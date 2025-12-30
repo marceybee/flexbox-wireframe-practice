@@ -1,0 +1,37 @@
+body {
+    background-color: #b2b6bf;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    text-align: center;
+    color: #FFFFFF;
+    padding: 10%;
+    flex: 1;
+}
+header {
+    background-color: #9e2063;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.article-container {
+    background-color: #24b57b;
+    padding: 10px;
+    border-radius: 10px; 
+    margin-bottom: 10px;
+}
+article {
+    background-color: #e3195c;
+    margin: 10px;
+    border-radius: 10px;
+}
+aside {
+    background-color: #116395;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+footer {
+    background-color: #e06a26;
+    border-radius: 10px; 
+}
